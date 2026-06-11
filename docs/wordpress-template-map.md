@@ -15,6 +15,19 @@
 - `page-calculator.php` из `calculator.html`
 - `page-contacts.php` из `contacts.html`
 
+## Статические прототипы разделов услуг
+
+Эти файлы не нужно превращать в отдельные шаблоны каждый по-своему. Их логично использовать как заполненные прототипы для `taxonomy-service_category.php` или как страницы верхнего уровня, где дочерние услуги выводятся циклом.
+
+- `montazh-krovli.html` - Монтаж кровли
+- `remont-krovli.html` - Ремонт кровли
+- `rekonstrukciya-demontazh.html` - Реконструкция и демонтаж
+- `izolyaciya.html` - Изоляция
+- `proektirovanie.html` - Проектирование
+- `obsledovanie.html` - Обследование
+- `bezopasnost-i-sistemy.html` - Безопасность и системы
+- `dopolnitelnye-uslugi.html` - Дополнительные услуги
+
 ## Полноценные page-шаблоны из меню
 
 - `page-actions.php` из `actions.html`
@@ -39,6 +52,10 @@
 
 ## Таксономии
 
-- `service_category` - монтаж, ремонт, изоляция, проектирование и т.д.
+- `service_category` - монтаж, ремонт, реконструкция, изоляция, проектирование, обследование, безопасность, дополнительные услуги
 - `case_type` - частный дом, склад, жк, промздание
 - `case_region` - город или район объекта
+
+## Логика услуг
+
+Не создавай отдельный статический файл под каждую услугу. В wordpress это должны быть записи `service`, а текущий `service-single.html` - один общий шаблон для `single-service.php`.

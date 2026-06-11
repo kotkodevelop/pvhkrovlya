@@ -56,3 +56,16 @@
 - `question`
 - `answer`
 - `related_services`
+
+
+## service_category / term fields
+
+- `category_hero_title`
+- `category_hero_text`
+- `category_hero_image`
+- `category_intro_text`
+- `category_benefits` repeater
+- `category_faq` relationship
+- `category_related_cases` relationship
+- `category_cta_title`
+- `category_cta_text`

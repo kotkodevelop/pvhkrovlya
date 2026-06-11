@@ -5,7 +5,7 @@
   const header = $('[data-header]');
   const progress = $('[data-progress]');
   const menuToggle = $('[data-menu-toggle]');
-  const mobileMenu = $('[data-mobile-menu]');
+  const siteMenu = $('[data-site-menu]');
   const modal = $('[data-modal]');
 
   const updateHeader = () => {
@@ -27,16 +27,42 @@
   updateHeader();
   updateProgress();
 
+  const openMenu = () => {
+    if (!siteMenu || !menuToggle) return;
+    siteMenu.classList.add('is-open');
+    siteMenu.setAttribute('aria-hidden', 'false');
+    menuToggle.classList.add('is-active');
+    menuToggle.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('menu-open');
+  };
+
+  const closeMenu = () => {
+    if (!siteMenu || !menuToggle) return;
+    siteMenu.classList.remove('is-open');
+    siteMenu.setAttribute('aria-hidden', 'true');
+    menuToggle.classList.remove('is-active');
+    menuToggle.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+  };
+
   menuToggle?.addEventListener('click', () => {
-    mobileMenu?.classList.toggle('is-open');
+    siteMenu?.classList.contains('is-open') ? closeMenu() : openMenu();
   });
 
-  $$('[data-mobile-menu] a').forEach((link) => {
-    link.addEventListener('click', () => mobileMenu?.classList.remove('is-open'));
+  $$('[data-menu-close]').forEach((item) => {
+    item.addEventListener('click', () => closeMenu());
+  });
+
+  $$('[data-site-menu] a').forEach((link) => {
+    const current = window.location.pathname.split('/').pop() || 'index.html';
+    const href = link.getAttribute('href')?.split('#')[0];
+    if (href === current) link.classList.add('is-current');
+    link.addEventListener('click', () => closeMenu());
   });
 
   const openModal = () => {
     if (!modal) return;
+    closeMenu();
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -49,10 +75,15 @@
     document.body.style.overflow = '';
   };
 
-  $$('[data-modal-open]').forEach((button) => button.addEventListener('click', (event) => { event.preventDefault(); openModal(); }));
+  $$('[data-modal-open]').forEach((button) => button.addEventListener('click', (event) => {
+    event.preventDefault();
+    openModal();
+  }));
   $$('[data-modal-close]').forEach((button) => button.addEventListener('click', closeModal));
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') closeModal();
+    if (event.key !== 'Escape') return;
+    closeMenu();
+    closeModal();
   });
 
   $$('.faq-q').forEach((button) => {
@@ -67,12 +98,6 @@
       const label = input.closest('label')?.querySelector('[data-file-label]');
       if (!label) return;
       label.textContent = input.files?.[0]?.name || 'Прикрепить проект или фото';
-    });
-  });
-
-  $$('.nav-drop > .nav__item').forEach((link) => {
-    link.addEventListener('click', (event) => {
-      if (window.matchMedia('(hover: none)').matches) return;
     });
   });
 
