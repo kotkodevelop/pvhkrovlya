@@ -92,8 +92,8 @@ h3{font-size:22px;line-height:1.18;letter-spacing:-.02em;margin-bottom:10px;font
 .hero__actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:38px}
 .hero__badges{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:650px}
 .hero-badge{display:flex;gap:12px;align-items:flex-start;padding-top:20px;border-top:1px solid rgba(255,255,255,.18)}
-.hero-badge__icon{flex:0 0 34px;width:34px;height:34px;border:1px solid rgba(200,160,101,.55);color:var(--gold);display:grid;place-items:center;border-radius:50%}
-.hero-badge strong{display:block;font-size:13px;line-height:1.25}.hero-badge span{display:block;margin-top:4px;color:rgba(255,255,255,.6);font-size:12px}
+.hero-badge__icon{flex:0 0 34px;width:34px;height:34px;text-align:center;border:1px solid rgba(200,160,101,.55);color:var(--gold);display:grid;place-items:center;border-radius:50%}
+.hero-badge strong{display:block;font-size:13px;line-height:1.25}.hero-badge span{display:flex;margin-top:4px;color:rgba(255,255,255,.6);font-size:12px;justify-content: center;}
 .calc-card{background:rgba(12,18,20,.88);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.14);padding:30px;border-radius:var(--radius);box-shadow:0 35px 80px rgba(0,0,0,.36)}
 .calc-card h3{font-size:26px;color:#fff;margin-bottom:6px}.calc-card p{color:rgba(255,255,255,.62);margin-bottom:22px;font-size:14px}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:7px}.field--wide{grid-column:1/-1}
