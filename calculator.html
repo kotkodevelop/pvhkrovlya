@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Калькулятор - ПВХ Кровля</title>
-<meta content="Шаблон калькулятора кровельных работ с формой заявки и прикреплением файла." name="description"/>
+<meta content="Онлайн-калькулятор кровельных работ: предварительный диапазон стоимости и сроков монтажа, ремонта, гидроизоляции и демонтажа." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
@@ -108,7 +108,7 @@
 </details>
 <details class="burger-menu-group" open="">
 <summary>Отзывы<span></span></summary>
-<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#text">Видеоотзывы</a></div>
+<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#video">Видеоотзывы</a></div>
 </details>
 <details class="burger-menu-group" open="">
 <summary>Полезная информация<span></span></summary>
@@ -128,40 +128,148 @@
 </aside>
 </div>
 </header>
-<main>
-<section class="inner-hero">
-<div class="inner-hero__bg" style="background-image:linear-gradient(90deg,rgba(7,11,12,.95),rgba(7,11,12,.72),rgba(7,11,12,.34)),url('assets/img/project-plan.png')"></div>
+<main><section class="inner-hero inner-hero--calculator">
+<div class="inner-hero__bg" style="background-image:linear-gradient(90deg,rgba(7,11,12,.96),rgba(7,11,12,.76),rgba(7,11,12,.36)),url('assets/img/project-plan.png')"></div>
 <div class="container inner-hero__inner reveal">
-<span class="eyebrow">Калькулятор</span>
+<span class="eyebrow">Предварительный расчёт за 1 минуту</span>
 <h1>Калькулятор кровельных работ</h1>
-<p>Демонстрационный шаблон формы расчета. В wordpress сюда можно подключить acf/options или js-логику расчета.</p>
+<p>Укажите параметры объекта и получите ориентировочный диапазон бюджета и сроков. Итоговую смету инженер фиксирует после проекта или замера.</p>
 <div class="hero__actions">
-<button class="btn btn--gold" data-modal-open="">Получить расчёт</button>
-<a class="btn btn--outline" href="cases.html">Смотреть работы</a>
+<a class="btn btn--gold" href="#roof-calculator">Рассчитать стоимость</a>
+<a class="btn btn--outline" href="prices.html">Посмотреть прайс</a>
 </div>
 </div>
-</section> <section class="section section--white"><div class="container calc-layout"><div class="reveal"><span class="eyebrow">Расчет</span><h2>Поля калькулятора</h2><div class="mini-grid"><article class="mini-card"><h3>Тип работ</h3><p>Монтаж, ремонт, демонтаж, гидроизоляция.</p></article><article class="mini-card"><h3>Площадь</h3><p>Расчетная площадь кровли в м².</p></article><article class="mini-card"><h3>Материалы</h3><p>Выбор системы и комплектации.</p></article></div><p class="lead calc-note">На статике форма работает как визуальный прототип. При посадке можно связать поля с отправкой на почту, crm и целями аналитики.</p></div><aside class="contact-card reveal">
-<span class="eyebrow">Заявка</span>
-<h3>Рассчитать стоимость</h3>
-<p class="text-muted">Опишите объект, приложите проект или фото. Ответим и подготовим предварительный расчёт.</p>
-<form class="js-form">
+</section><section class="section section--white calculator-section" id="roof-calculator">
+<div class="container">
+<div class="section-head reveal">
+<div>
+<span class="eyebrow">Калькулятор</span>
+<h2>Получите ориентир по бюджету</h2>
+<p class="lead">Расчёт основан на базовых ценах раздела «Цены» и корректируется по площади, типу кровли, состоянию основания и комплектации.</p>
+</div>
+<div class="calculator-head-note">Без регистрации<br/><strong>результат сразу на экране</strong></div>
+</div>
+<div class="roof-calculator reveal" data-roof-calculator="full">
+<div class="roof-calculator__form">
+<div class="calculator-block">
+<div class="calculator-block__head"><span>01</span><div><h3>Основная задача</h3><p>Выберите ближайший тип работ</p></div></div>
+<div class="choice-grid choice-grid--4" data-choice-group="">
+<label class="choice-card"><input checked="" name="calc_service" type="radio" value="installation"/><span><b>Монтаж</b><small>Новая кровельная система</small></span></label>
+<label class="choice-card"><input name="calc_service" type="radio" value="repair"/><span><b>Ремонт</b><small>Локальный или капитальный</small></span></label>
+<label class="choice-card"><input name="calc_service" type="radio" value="waterproofing"/><span><b>Гидроизоляция</b><small>Основание, терраса, кровля</small></span></label>
+<label class="choice-card"><input name="calc_service" type="radio" value="dismantling"/><span><b>Демонтаж</b><small>Снятие старого покрытия</small></span></label>
+</div>
+</div>
+<div class="calculator-block">
+<div class="calculator-block__head"><span>02</span><div><h3>Параметры объекта</h3><p>Данные можно указать приблизительно</p></div></div>
+<div class="calculator-fields">
+<div class="field calculator-area-field">
+<label for="calc-area-number">Площадь кровли, м²</label>
+<div class="area-control">
+<input class="input" data-calc-area-number="" id="calc-area-number" inputmode="numeric" max="20000" min="20" name="calc_area" step="10" type="number" value="240"/>
+<span>м²</span>
+</div>
+<input aria-label="Площадь кровли" data-calc-area-range="" max="3000" min="20" step="10" type="range" value="240"/>
+<div class="range-labels"><span>20 м²</span><span>3 000+ м²</span></div>
+</div>
+<div class="field">
+<label for="calc-roof-type">Тип кровли</label>
+<select data-calc-roof="" id="calc-roof-type" name="calc_roof_type">
+<option value="flat">Плоская кровля</option>
+<option value="membrane">Мембранная кровля</option>
+<option value="soft">Мягкая / наплавляемая</option>
+<option value="pitched">Скатная кровля</option>
+</select>
+</div>
+<div class="field">
+<label for="calc-complexity">Сложность объекта</label>
+<select data-calc-complexity="" id="calc-complexity" name="calc_complexity">
+<option value="simple">Простая геометрия</option>
+<option selected="" value="standard">Стандартная</option>
+<option value="complex">Много примыканий и проходок</option>
+</select>
+</div>
+</div>
+</div>
+<div class="calculator-block">
+<div class="calculator-block__head"><span>03</span><div><h3>Комплектация</h3><p>Влияет на материалы и гарантийный ресурс</p></div></div>
+<div class="choice-grid choice-grid--3" data-choice-group="">
+<label class="choice-card"><input name="calc_package" type="radio" value="basic"/><span><b>Базовая</b><small>Рациональный минимум</small></span></label>
+<label class="choice-card"><input checked="" name="calc_package" type="radio" value="standard"/><span><b>Стандарт</b><small>Оптимальный баланс</small></span></label>
+<label class="choice-card"><input name="calc_package" type="radio" value="premium"/><span><b>Премиум</b><small>Повышенный ресурс</small></span></label>
+</div>
+<div class="addon-grid">
+<label class="addon-check"><input data-calc-addon="" type="checkbox" value="dismantling"/><span><b>Демонтаж старого покрытия</b><small>Добавить к основным работам</small></span></label>
+<label class="addon-check"><input data-calc-addon="" type="checkbox" value="insulation"/><span><b>Утепление кровли</b><small>Материал и монтаж</small></span></label>
+<label class="addon-check"><input data-calc-addon="" type="checkbox" value="vapor"/><span><b>Пароизоляция</b><small>Устройство дополнительного слоя</small></span></label>
+</div>
+</div>
+</div>
+<aside aria-live="polite" class="calculator-result">
+<span class="eyebrow">Предварительный результат</span>
+<p class="calculator-result__label">Ориентировочный бюджет</p>
+<strong class="calculator-result__price" data-calc-price="">408 000–515 000 ₽</strong>
+<div class="calculator-result__metrics">
+<div><span>Ориентир за м²</span><b data-calc-per-meter="">1 700–2 150 ₽</b></div>
+<div><span>Срок выполнения</span><b data-calc-days="">4–6 рабочих дней</b></div>
+</div>
+<div class="calculator-summary">
+<h3>В расчёте</h3>
+<ul data-calc-summary=""><li>Монтаж кровельной системы</li><li>240 м²</li><li>Плоская кровля</li><li>Стандартная сложность</li><li>Стандартная комплектация</li></ul>
+</div>
+<button class="btn btn--gold btn--full" data-scroll-to-lead="" type="button">Получить точную смету</button>
+<p class="calculator-disclaimer">Расчёт не является публичной офертой. Точная стоимость зависит от проекта, основания, узлов, логистики и условий производства работ.</p>
+</aside>
+</div>
+</div>
+</section><section class="section calculator-lead-section" id="calculator-request">
+<div class="container calculator-lead reveal">
+<div class="calculator-lead__copy">
+<span class="eyebrow">Точная смета</span>
+<h2>Отправьте результат инженеру</h2>
+<p class="lead">Приложите проект, ведомость или фотографии. Мы проверим исходные данные, предложим кровельную систему и подготовим смету по этапам.</p>
+<div class="calculator-lead__benefits">
+<span>Ответ в рабочее время</span>
+<span>Смета без скрытых работ</span>
+<span>Фиксация стоимости по договору</span>
+</div>
+</div>
+<form class="contact-card contact-card--premium js-form calculator-request-form" data-calculator-lead="" data-form-context="calculator"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
+<h3>Получить точный расчёт</h3>
+<p class="text-muted" data-calc-lead-summary="">Параметры калькулятора будут приложены к заявке автоматически.</p>
+<input data-calc-hidden-summary="" name="calculator_summary" type="hidden"/>
+<input data-calc-hidden-min="" name="calculator_min" type="hidden"/>
+<input data-calc-hidden-max="" name="calculator_max" type="hidden"/>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" required=""/></div>
-<div class="field field--wide"><label>Комментарий</label><textarea placeholder="Площадь, тип кровли, задача" rows="4"></textarea></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="calculator-name">Имя</label><input autocomplete="name" class="input" id="calculator-name" name="name" required=""/></div>
+<div class="field"><label for="calculator-phone">Телефон</label><input autocomplete="tel" class="input" id="calculator-phone" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field field--wide"><label for="calculator-comment">Комментарий</label><textarea id="calculator-comment" name="comment" placeholder="Адрес, особенности объекта или удобное время для звонка" rows="4"></textarea></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить расчёт</button>
+<p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
-</aside></div></section> <section class="section section--dark section-compact">
+</div>
+</section><section class="section section--white">
+<div class="container">
+<div class="section-head reveal"><div><span class="eyebrow">Точность сметы</span><h2>Что сильнее всего влияет на цену</h2></div><a class="link-line" href="prices.html">Открыть прайс</a></div>
+<div class="factor-grid">
+<article class="factor-card reveal"><span>01</span><h3>Состояние основания</h3><p>Ремонт стяжки, просушка, выравнивание и подготовка поверхности считаются после обследования.</p></article>
+<article class="factor-card reveal"><span>02</span><h3>Узлы и примыкания</h3><p>Парапеты, воронки, трубы, шахты и оборудование увеличивают трудоёмкость работ.</p></article>
+<article class="factor-card reveal"><span>03</span><h3>Кровельный пирог</h3><p>Толщина утепления, пароизоляция, разделительные слои и тип мембраны влияют на материалы.</p></article>
+<article class="factor-card reveal"><span>04</span><h3>Логистика объекта</h3><p>Высота, режим допуска, подъём материалов и возможность складирования учитываются отдельно.</p></article>
+</div>
+</div>
+</section>
+<section class="section section--dark section-compact">
 <div class="container cta-strip reveal">
 <div>
 <span class="eyebrow">Расчёт</span>
-<h2>Нужна смета по объекту?</h2>
-<p>Пришлите проект, фото или площадь кровли. Подготовим предварительный расчет и предложим техническое решение.</p>
+<h2>Есть проект или ведомость объёмов?</h2>
+<p>Прикрепите документы к заявке выше — инженер проверит расчёт и подготовит коммерческое предложение.</p>
 </div>
-<button class="btn btn--gold" data-modal-open="">Получить расчёт</button>
+<a class="btn btn--gold" href="#calculator-request">Отправить проект</a>
 </div>
 </section>
 </main>
@@ -195,16 +303,16 @@
 <span class="eyebrow">Заявка</span>
 <h2>Получить расчёт</h2>
 <p class="text-muted">Прикрепите проект или фото кровли. Инженер уточнит детали и подготовит предварительную смету.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="calculator"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" required=""/></div>
-<div class="field"><label>Услуга</label><select><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
-<div class="field"><label>Площадь</label><input class="input" placeholder="Например, 240 м²"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="calculator-form-2-field-1">Имя</label><input autocomplete="name" class="input" id="calculator-form-2-field-1" name="name" placeholder="Ваше имя" required=""/></div>
+<div class="field"><label for="calculator-form-2-field-2">Телефон</label><input autocomplete="tel" class="input" id="calculator-form-2-field-2" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="calculator-form-2-field-3">Услуга</label><select id="calculator-form-2-field-3" name="service"><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
+<div class="field"><label for="calculator-form-2-field-4">Площадь</label><input class="input" id="calculator-form-2-field-4" name="area" placeholder="Например, 240 м²"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </div>
 </div>

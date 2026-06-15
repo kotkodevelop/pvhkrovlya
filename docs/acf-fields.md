@@ -48,8 +48,11 @@
 - `client_name`
 - `object_name`
 - `review_text`
-- `video_url`
+- `video_url` - YouTube, Vimeo или внешний URL
+- `video_file` - локальный mp4-файл
 - `preview_image`
+- `video_duration`
+- `object_region`
 
 ## faq
 
@@ -69,3 +72,18 @@
 - `category_related_cases` relationship
 - `category_cta_title`
 - `category_cta_text`
+
+## calculator settings
+
+Рекомендуется хранить коэффициенты на options page, чтобы менеджер мог менять ориентиры без правки js:
+
+- `calculator_services` repeater: key, title, base_price_m2, minimum_price, productivity_per_day
+- `calculator_roof_types` repeater: key, title, coefficient
+- `calculator_packages` repeater: key, title, coefficient
+- `calculator_complexity` repeater: key, title, coefficient
+- `calculator_addons` repeater: key, title, price_m2
+- `calculator_range_min_coefficient`
+- `calculator_range_max_coefficient`
+- `calculator_disclaimer`
+
+При переносе на wordpress значения лучше передать в `main.js` через `wp_localize_script()` или `wp_add_inline_script()`. Результат калькулятора уже записывается в hidden-поля формы: `calculator_summary`, `calculator_min`, `calculator_max`.

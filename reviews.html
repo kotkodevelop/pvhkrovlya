@@ -10,6 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
 <link href="assets/css/main.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.css" rel="stylesheet"/>
 </head>
 <body class="">
 <div class="progress" data-progress=""></div>
@@ -108,7 +109,7 @@
 </details>
 <details class="burger-menu-group" open="">
 <summary>Отзывы<span></span></summary>
-<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#text">Видеоотзывы</a></div>
+<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#video">Видеоотзывы</a></div>
 </details>
 <details class="burger-menu-group" open="">
 <summary>Полезная информация<span></span></summary>
@@ -140,7 +141,31 @@
 <a class="btn btn--outline" href="cases.html">Смотреть работы</a>
 </div>
 </div>
-</section> <section class="section section--white" id="text"><div class="container"><div class="section-head reveal"><div><span class="eyebrow">Доверие</span><h2>Текстовые и видеоотзывы</h2></div></div><div class="reviews-grid"><article class="review-card reveal"><div class="review-card__img"><img alt="Отзыв" src="assets/img/case-villa.png"/><span class="play">▶</span></div><div><p class="quote">«Работы выполнили по согласованной смете, присылали фотоотчет, объект сдали в срок.»</p><p class="author">Коммерческий объект, Москва</p></div></article><article class="review-card reveal"><div class="review-card__img"><img alt="Отзыв" src="assets/img/case-residence.png"/><span class="play">▶</span></div><div><p class="quote">«Понравилось, что сразу объяснили слабые места кровли и предложили понятное решение.»</p><p class="author">Складской комплекс, Московская область</p></div></article></div></div></section> <section class="section section--dark section-compact">
+</section> <section class="section section--white" id="text">
+<div class="container">
+<div class="section-head reveal"><div><span class="eyebrow">Отзывы клиентов</span><h2>Что говорят о нашей работе</h2></div><p>Отзывы о соблюдении сметы, сроках, технических решениях и коммуникации на объекте.</p></div>
+<div class="text-reviews-grid">
+<article class="text-review-card reveal"><div class="text-review-card__mark">“</div><p class="quote">Работы выполнили по согласованной смете, присылали фотоотчет, объект сдали в срок. Все этапы и дополнительные работы согласовывали заранее.</p><div class="text-review-card__footer"><strong>Коммерческий объект</strong><span>Москва</span></div></article>
+<article class="text-review-card reveal"><div class="text-review-card__mark">“</div><p class="quote">Понравилось, что сразу объяснили слабые места кровли и предложили понятное решение без ненужного удорожания.</p><div class="text-review-card__footer"><strong>Складской комплекс</strong><span>Московская область</span></div></article>
+</div>
+</div>
+</section>
+<section class="section section--soft" id="video">
+<div class="container">
+<div class="section-head reveal"><div><span class="eyebrow">Видеоотзывы</span><h2>Отзывы с выполненных объектов</h2></div><p>Нажмите на карточку - ролик откроется в модальном окне Fancybox. В архиве установлены короткие тестовые видео для демонстрации.</p></div>
+<div class="video-reviews-grid">
+<a aria-label="Открыть видеоотзыв с коммерческого объекта" class="video-review-card reveal" data-caption="Коммерческий объект, Москва" data-fancybox="video-reviews" data-height="720" data-type="html5video" data-video-review="commercial" data-width="1280" href="assets/video/review-commercial.mp4">
+<span class="video-review-card__media"><img alt="Превью видеоотзыва с коммерческого объекта" decoding="async" height="720" loading="lazy" src="assets/img/video-review-commercial.jpg" width="1280"/><span class="video-review-card__play" aria-hidden="true">▶</span><span class="video-review-card__duration">00:05</span></span>
+<span class="video-review-card__body"><small>Коммерческий объект</small><strong>Монтаж плоской кровли</strong><span>Москва</span></span>
+</a>
+<a aria-label="Открыть видеоотзыв со складского комплекса" class="video-review-card reveal" data-caption="Складской комплекс, Московская область" data-fancybox="video-reviews" data-height="720" data-type="html5video" data-video-review="warehouse" data-width="1280" href="assets/video/review-warehouse.mp4">
+<span class="video-review-card__media"><img alt="Превью видеоотзыва со складского комплекса" decoding="async" height="720" loading="lazy" src="assets/img/video-review-warehouse.jpg" width="1280"/><span class="video-review-card__play" aria-hidden="true">▶</span><span class="video-review-card__duration">00:05</span></span>
+<span class="video-review-card__body"><small>Складской комплекс</small><strong>Ремонт мембранной кровли</strong><span>Московская область</span></span>
+</a>
+</div>
+</div>
+</section>
+<section class="section section--dark section-compact">
 <div class="container cta-strip reveal">
 <div>
 <span class="eyebrow">Расчёт</span>
@@ -181,19 +206,20 @@
 <span class="eyebrow">Заявка</span>
 <h2>Получить расчёт</h2>
 <p class="text-muted">Прикрепите проект или фото кровли. Инженер уточнит детали и подготовит предварительную смету.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="reviews"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" required=""/></div>
-<div class="field"><label>Услуга</label><select><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
-<div class="field"><label>Площадь</label><input class="input" placeholder="Например, 240 м²"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="reviews-form-1-field-1">Имя</label><input autocomplete="name" class="input" id="reviews-form-1-field-1" name="name" placeholder="Ваше имя" required=""/></div>
+<div class="field"><label for="reviews-form-1-field-2">Телефон</label><input autocomplete="tel" class="input" id="reviews-form-1-field-2" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="reviews-form-1-field-3">Услуга</label><select id="reviews-form-1-field-3" name="service"><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
+<div class="field"><label for="reviews-form-1-field-4">Площадь</label><input class="input" id="reviews-form-1-field-4" name="area" placeholder="Например, 240 м²"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </div>
 </div>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.umd.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

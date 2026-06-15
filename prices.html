@@ -108,7 +108,7 @@
 </details>
 <details class="burger-menu-group" open="">
 <summary>Отзывы<span></span></summary>
-<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#text">Видеоотзывы</a></div>
+<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#video">Видеоотзывы</a></div>
 </details>
 <details class="burger-menu-group" open="">
 <summary>Полезная информация<span></span></summary>
@@ -140,19 +140,19 @@
 <a class="btn btn--outline" href="cases.html">Смотреть работы</a>
 </div>
 </div>
-</section> <section class="section section--white"><div class="container calc-layout"><div class="reveal"><span class="eyebrow">Прайс</span><h2>Ориентиры стоимости</h2><table class="price-table"><thead><tr><th>Услуга</th><th>Цена</th><th>Комментарий</th></tr></thead><tbody><tr><td>Монтаж ПВХ-мембраны</td><td>от 1 850 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Ремонт плоской кровли</td><td>от 650 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Гидроизоляция</td><td>от 350 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Демонтаж покрытия</td><td>от 450 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Диагностика кровли</td><td>от 7 000 ₽</td><td>по проекту и замеру</td></tr></tbody></table><div class="feature-grid feature-grid--mt" id="materials"><article class="mini-card"><h3>Мембрана</h3><p>Цена зависит от толщины, производителя и комплектации.</p></article><article class="mini-card"><h3>Утеплитель</h3><p>Подбирается по теплотехнике и нагрузкам.</p></article><article class="mini-card"><h3>Крепеж</h3><p>Рассчитывается под основание и ветровые зоны.</p></article><article class="mini-card"><h3>Примыкания</h3><p>Сильно влияют на итоговую смету.</p></article></div></div><aside class="contact-card reveal">
+</section> <section class="section section--white"><div class="container calc-layout"><div class="reveal"><span class="eyebrow">Прайс</span><h2>Ориентиры стоимости</h2><table class="price-table"><thead><tr><th>Услуга</th><th>Цена</th><th>Комментарий</th></tr></thead><tbody><tr><td>Монтаж ПВХ-мембраны</td><td>от 1 850 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Ремонт плоской кровли</td><td>от 650 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Гидроизоляция</td><td>от 350 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Демонтаж покрытия</td><td>от 450 ₽/м²</td><td>по проекту и замеру</td></tr><tr><td>Диагностика кровли</td><td>от 7 000 ₽</td><td>по проекту и замеру</td></tr></tbody></table><div class="price-calculator-cta"><div><strong>Хотите посчитать свой объект?</strong><span>Укажите площадь и комплектацию — калькулятор покажет диапазон бюджета.</span></div><a class="btn btn--dark" href="calculator.html">Открыть калькулятор</a></div><div class="feature-grid feature-grid--mt" id="materials"><article class="mini-card"><h3>Мембрана</h3><p>Цена зависит от толщины, производителя и комплектации.</p></article><article class="mini-card"><h3>Утеплитель</h3><p>Подбирается по теплотехнике и нагрузкам.</p></article><article class="mini-card"><h3>Крепеж</h3><p>Рассчитывается под основание и ветровые зоны.</p></article><article class="mini-card"><h3>Примыкания</h3><p>Сильно влияют на итоговую смету.</p></article></div></div><aside class="contact-card reveal">
 <span class="eyebrow">Заявка</span>
 <h3>Получить точную смету</h3>
 <p class="text-muted">Опишите объект, приложите проект или фото. Ответим и подготовим предварительный расчёт.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="prices"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" required=""/></div>
-<div class="field field--wide"><label>Комментарий</label><textarea placeholder="Площадь, тип кровли, задача" rows="4"></textarea></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="prices-form-1-field-1">Имя</label><input autocomplete="name" class="input" id="prices-form-1-field-1" name="name" required=""/></div>
+<div class="field"><label for="prices-form-1-field-2">Телефон</label><input autocomplete="tel" class="input" id="prices-form-1-field-2" name="phone" required="" type="tel"/></div>
+<div class="field field--wide"><label for="prices-form-1-field-3">Комментарий</label><textarea id="prices-form-1-field-3" name="comment" placeholder="Площадь, тип кровли, задача" rows="4"></textarea></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </aside></div></section> <section class="section section--dark section-compact">
 <div class="container cta-strip reveal">
@@ -195,16 +195,16 @@
 <span class="eyebrow">Заявка</span>
 <h2>Получить расчёт</h2>
 <p class="text-muted">Прикрепите проект или фото кровли. Инженер уточнит детали и подготовит предварительную смету.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="prices"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" required=""/></div>
-<div class="field"><label>Услуга</label><select><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
-<div class="field"><label>Площадь</label><input class="input" placeholder="Например, 240 м²"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="prices-form-2-field-1">Имя</label><input autocomplete="name" class="input" id="prices-form-2-field-1" name="name" placeholder="Ваше имя" required=""/></div>
+<div class="field"><label for="prices-form-2-field-2">Телефон</label><input autocomplete="tel" class="input" id="prices-form-2-field-2" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="prices-form-2-field-3">Услуга</label><select id="prices-form-2-field-3" name="service"><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
+<div class="field"><label for="prices-form-2-field-4">Площадь</label><input class="input" id="prices-form-2-field-4" name="area" placeholder="Например, 240 м²"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </div>
 </div>

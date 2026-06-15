@@ -108,7 +108,7 @@
 </details>
 <details class="burger-menu-group" open="">
 <summary>Отзывы<span></span></summary>
-<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#text">Видеоотзывы</a></div>
+<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#video">Видеоотзывы</a></div>
 </details>
 <details class="burger-menu-group" open="">
 <summary>Полезная информация<span></span></summary>
@@ -141,28 +141,28 @@
 </div>
 </div>
 </section> <section class="section section--white"><div class="container"><div class="section-head reveal"><div><span class="eyebrow">Архив</span><h2>Кейсы и объекты</h2></div></div><div class="cases-grid"><article class="case-card reveal">
-<div class="case-card__img"><img alt="Загородная резиденция Рублево" src="assets/img/case-villa.png"/></div>
+<div class="case-card__img"><img alt="Загородная резиденция Рублево" src="assets/img/case-villa.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>Загородная резиденция Рублево</h3>
 <div class="case-meta"><span><b>Объект:</b> жилой объект</span><span><b>Площадь:</b> 2 338 м²</span><span><b>Система:</b> ПВХ-мембрана с утеплением</span></div>
 <a class="link-line" href="case-single.html">Смотреть шаблон кейса</a>
 </div>
 </article><article class="case-card reveal">
-<div class="case-card__img"><img alt="Складской комплекс Химки" src="assets/img/case-residence.png"/></div>
+<div class="case-card__img"><img alt="Складской комплекс Химки" src="assets/img/case-residence.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>Складской комплекс Химки</h3>
 <div class="case-meta"><span><b>Объект:</b> складской объект</span><span><b>Площадь:</b> 4 136 м²</span><span><b>Система:</b> мембранная кровля по профлисту</span></div>
 <a class="link-line" href="case-single.html">Смотреть шаблон кейса</a>
 </div>
 </article><article class="case-card reveal">
-<div class="case-card__img"><img alt="Складской комплекс Нахабино" src="assets/img/roof-membrane.png"/></div>
+<div class="case-card__img"><img alt="Складской комплекс Нахабино" src="assets/img/roof-membrane.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>Складской комплекс Нахабино</h3>
 <div class="case-meta"><span><b>Объект:</b> складской объект</span><span><b>Площадь:</b> 2 916 м²</span><span><b>Система:</b> ремонт и восстановление кровли</span></div>
 <a class="link-line" href="case-single.html">Смотреть шаблон кейса</a>
 </div>
 </article><article class="case-card reveal">
-<div class="case-card__img"><img alt="ЖК Fairmont Vesper" src="assets/img/green-roof.png"/></div>
+<div class="case-card__img"><img alt="ЖК Fairmont Vesper" src="assets/img/green-roof.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>ЖК Fairmont Vesper</h3>
 <div class="case-meta"><span><b>Объект:</b> жилой комплекс</span><span><b>Площадь:</b> 1 837 м²</span><span><b>Система:</b> плоская кровля с примыканиями</span></div>
@@ -209,16 +209,16 @@
 <span class="eyebrow">Заявка</span>
 <h2>Получить расчёт</h2>
 <p class="text-muted">Прикрепите проект или фото кровли. Инженер уточнит детали и подготовит предварительную смету.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="cases"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" required=""/></div>
-<div class="field"><label>Услуга</label><select><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
-<div class="field"><label>Площадь</label><input class="input" placeholder="Например, 240 м²"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="cases-form-1-field-1">Имя</label><input autocomplete="name" class="input" id="cases-form-1-field-1" name="name" placeholder="Ваше имя" required=""/></div>
+<div class="field"><label for="cases-form-1-field-2">Телефон</label><input autocomplete="tel" class="input" id="cases-form-1-field-2" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="cases-form-1-field-3">Услуга</label><select id="cases-form-1-field-3" name="service"><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
+<div class="field"><label for="cases-form-1-field-4">Площадь</label><input class="input" id="cases-form-1-field-4" name="area" placeholder="Например, 240 м²"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </div>
 </div>

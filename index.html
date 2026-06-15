@@ -108,7 +108,7 @@
 </details>
 <details class="burger-menu-group" open="">
 <summary>Отзывы<span></span></summary>
-<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#text">Видеоотзывы</a></div>
+<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#video">Видеоотзывы</a></div>
 </details>
 <details class="burger-menu-group" open="">
 <summary>Полезная информация<span></span></summary>
@@ -146,101 +146,104 @@
 <aside class="calc-card reveal">
 <h3>Быстрый расчет стоимости</h3>
 <p>Ответим и предложим оптимальную кровельную систему.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="index-hero">
+<div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" type="text"/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" type="tel"/></div>
-<div class="field"><label>Тип объекта</label><select><option>Жилое здание</option><option>Промышленное</option><option>Складское</option><option>Коммерческий объект</option></select></div>
-<div class="field"><label>Площадь кровли</label><input class="input" placeholder="240 м²" type="number"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="hero-name">Имя</label><input autocomplete="name" class="input" id="hero-name" name="name" placeholder="Ваше имя" required="" type="text"/></div>
+<div class="field"><label for="hero-phone">Телефон</label><input autocomplete="tel" class="input" id="hero-phone" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="hero-object-type">Тип объекта</label><select id="hero-object-type" name="object_type"><option>Жилое здание</option><option>Промышленное</option><option>Складское</option><option>Коммерческий объект</option></select></div>
+<div class="field"><label for="hero-area">Площадь кровли</label><input class="input" id="hero-area" min="1" name="area" placeholder="240 м²" type="number"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<input name="request_type" type="hidden" value="Быстрый расчет с главной"/>
 </div>
 <button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check consent-check--dark"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </aside>
 </div>
 </section>
 <section class="section section--white"><div class="container"><div class="section-head reveal"><div><span class="eyebrow">Направления</span><h2>Услуги по кровле</h2></div><a class="link-line" href="uslugi.html">Все услуги</a></div><div class="services-grid services-grid--4"><article class="service-card reveal">
-<div class="service-card__img"><img alt="Монтаж кровли" src="assets/img/hero-flat-roof.png"/></div>
+<div class="service-card__img"><img alt="Монтаж кровли" src="assets/img/hero-flat-roof.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Монтаж кровли</h3>
 <p>Полный цикл устройства кровельных систем: обследование, смета, материалы, монтаж и сдача объекта.</p>
 <a class="link-line" href="montazh-krovli.html">Подробнее</a>
 </div>
 </article><article class="service-card reveal">
-<div class="service-card__img"><img alt="Ремонт кровли" src="assets/img/roof-membrane.png"/></div>
+<div class="service-card__img"><img alt="Ремонт кровли" src="assets/img/roof-membrane.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Ремонт кровли</h3>
 <p>Поиск протечек, восстановление покрытия, капитальный и локальный ремонт без лишнего визуального шума.</p>
 <a class="link-line" href="remont-krovli.html">Подробнее</a>
 </div>
 </article><article class="service-card reveal">
-<div class="service-card__img"><img alt="Реконструкция и демонтаж" src="assets/img/material-roll.png"/></div>
+<div class="service-card__img"><img alt="Реконструкция и демонтаж" src="assets/img/material-roll.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Реконструкция и демонтаж</h3>
 <p>Замена старых покрытий, демонтаж кровельного пирога и подготовка основания под новую систему.</p>
 <a class="link-line" href="rekonstrukciya-demontazh.html">Подробнее</a>
 </div>
 </article><article class="service-card reveal">
-<div class="service-card__img"><img alt="Изоляция" src="assets/img/green-roof.png"/></div>
+<div class="service-card__img"><img alt="Изоляция" src="assets/img/green-roof.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Изоляция</h3>
 <p>Гидроизоляция, утепление и пароизоляция кровель, террас, паркингов и технических зон.</p>
 <a class="link-line" href="izolyaciya.html">Подробнее</a>
 </div>
 </article><article class="service-card reveal">
-<div class="service-card__img"><img alt="Проектирование" src="assets/img/project-plan.png"/></div>
+<div class="service-card__img"><img alt="Проектирование" src="assets/img/project-plan.png" width="1000" height="700" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Проектирование</h3>
 <p>Технические решения, узлы, уклоны, спецификации материалов и подготовка к монтажу.</p>
 <a class="link-line" href="proektirovanie.html">Подробнее</a>
 </div>
 </article><article class="service-card reveal">
-<div class="service-card__img"><img alt="Обследование" src="assets/img/drone-check.png"/></div>
+<div class="service-card__img"><img alt="Обследование" src="assets/img/drone-check.png" width="1000" height="700" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Обследование</h3>
 <p>Диагностика, фотофиксация, дефектовка и рекомендации по ремонту или полной замене.</p>
 <a class="link-line" href="obsledovanie.html">Подробнее</a>
 </div>
 </article><article class="service-card reveal">
-<div class="service-card__img"><img alt="Безопасность и системы" src="assets/img/house-flat.png"/></div>
+<div class="service-card__img"><img alt="Безопасность и системы" src="assets/img/house-flat.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Безопасность и системы</h3>
 <p>Снегозадержатели, ограждения, молниезащита, обогрев кровли и греющий кабель.</p>
 <a class="link-line" href="bezopasnost-i-sistemy.html">Подробнее</a>
 </div>
 </article><article class="service-card reveal">
-<div class="service-card__img"><img alt="Дополнительные услуги" src="assets/img/team-roof.png"/></div>
+<div class="service-card__img"><img alt="Дополнительные услуги" src="assets/img/team-roof.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="service-card__body">
 <h3>Дополнительные услуги</h3>
 <p>Сезонное обслуживание и сопутствующие работы для продления срока службы кровли.</p>
 <a class="link-line" href="dopolnitelnye-uslugi.html">Подробнее</a>
 </div>
 </article></div></div></section>
-<section class="section"><div class="container"><div class="trust reveal"><div class="trust__left"><span class="eyebrow">Экспертность</span><h2>Подрядчик полного цикла</h2><p class="lead">Берем на себя замер, смету, техническое решение, поставку материалов, монтаж, фотоотчет и гарантийное сопровождение.</p><div class="stats"><div class="stat"><strong>7+</strong><span>лет на рынке РФ</span></div><div class="stat"><strong>20+</strong><span>человек в штате</span></div><div class="stat"><strong>5+</strong><span>лет опыт бригадиров</span></div><div class="stat"><strong>12+</strong><span>лет опыт руководителей</span></div></div><div class="badge-row"><div class="trust-badge">Собственное оборудование</div><div class="trust-badge">Прямые поставщики</div><div class="trust-badge">Документация</div><div class="trust-badge">Фиксация сметы</div></div></div><div class="trust__right"><div class="trust__photo"><img alt="Команда кровельщиков" src="assets/img/team-roof.png"/></div><div class="trust__panel"><h3>Инженерный подход</h3><p>Подбираем систему под основание, нагрузку, водоотвод и эксплуатацию.</p><a class="link-line" href="about.html">О компании</a></div></div></div></div></section>
+<section class="section"><div class="container"><div class="trust reveal"><div class="trust__left"><span class="eyebrow">Экспертность</span><h2>Подрядчик полного цикла</h2><p class="lead">Берем на себя замер, смету, техническое решение, поставку материалов, монтаж, фотоотчет и гарантийное сопровождение.</p><div class="stats"><div class="stat"><strong>7+</strong><span>лет на рынке РФ</span></div><div class="stat"><strong>20+</strong><span>человек в штате</span></div><div class="stat"><strong>5+</strong><span>лет опыт бригадиров</span></div><div class="stat"><strong>12+</strong><span>лет опыт руководителей</span></div></div><div class="badge-row"><div class="trust-badge">Собственное оборудование</div><div class="trust-badge">Прямые поставщики</div><div class="trust-badge">Документация</div><div class="trust-badge">Фиксация сметы</div></div></div><div class="trust__right"><div class="trust__photo"><img alt="Команда кровельщиков" src="assets/img/team-roof.png" width="512" height="512" decoding="async" loading="lazy"/></div><div class="trust__panel"><h3>Инженерный подход</h3><p>Подбираем систему под основание, нагрузку, водоотвод и эксплуатацию.</p><a class="link-line" href="about.html">О компании</a></div></div></div></div></section>
 <section class="section section--white"><div class="container"><div class="section-head reveal"><div><span class="eyebrow">Объекты</span><h2>Выполненные работы</h2></div><a class="link-line" href="cases.html">Все кейсы</a></div><div class="cases-grid"><article class="case-card reveal">
-<div class="case-card__img"><img alt="Загородная резиденция Рублево" src="assets/img/case-villa.png"/></div>
+<div class="case-card__img"><img alt="Загородная резиденция Рублево" src="assets/img/case-villa.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>Загородная резиденция Рублево</h3>
 <div class="case-meta"><span><b>Объект:</b> жилой объект</span><span><b>Площадь:</b> 2 338 м²</span><span><b>Система:</b> ПВХ-мембрана с утеплением</span></div>
 <a class="link-line" href="case-single.html">Смотреть шаблон кейса</a>
 </div>
 </article><article class="case-card reveal">
-<div class="case-card__img"><img alt="Складской комплекс Химки" src="assets/img/case-residence.png"/></div>
+<div class="case-card__img"><img alt="Складской комплекс Химки" src="assets/img/case-residence.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>Складской комплекс Химки</h3>
 <div class="case-meta"><span><b>Объект:</b> складской объект</span><span><b>Площадь:</b> 4 136 м²</span><span><b>Система:</b> мембранная кровля по профлисту</span></div>
 <a class="link-line" href="case-single.html">Смотреть шаблон кейса</a>
 </div>
 </article><article class="case-card reveal">
-<div class="case-card__img"><img alt="Складской комплекс Нахабино" src="assets/img/roof-membrane.png"/></div>
+<div class="case-card__img"><img alt="Складской комплекс Нахабино" src="assets/img/roof-membrane.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>Складской комплекс Нахабино</h3>
 <div class="case-meta"><span><b>Объект:</b> складской объект</span><span><b>Площадь:</b> 2 916 м²</span><span><b>Система:</b> ремонт и восстановление кровли</span></div>
 <a class="link-line" href="case-single.html">Смотреть шаблон кейса</a>
 </div>
 </article><article class="case-card reveal">
-<div class="case-card__img"><img alt="ЖК Fairmont Vesper" src="assets/img/green-roof.png"/></div>
+<div class="case-card__img"><img alt="ЖК Fairmont Vesper" src="assets/img/green-roof.png" width="512" height="512" decoding="async" loading="lazy"/></div>
 <div class="case-card__body">
 <h3>ЖК Fairmont Vesper</h3>
 <div class="case-meta"><span><b>Объект:</b> жилой комплекс</span><span><b>Площадь:</b> 1 837 м²</span><span><b>Система:</b> плоская кровля с примыканиями</span></div>
@@ -269,15 +272,15 @@
 <span class="eyebrow">Заявка</span>
 <h3>Задать вопрос инженеру</h3>
 <p class="text-muted">Опишите объект, приложите проект или фото. Ответим и подготовим предварительный расчёт.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="index"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" required=""/></div>
-<div class="field field--wide"><label>Комментарий</label><textarea placeholder="Площадь, тип кровли, задача" rows="4"></textarea></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="index-form-2-field-1">Имя</label><input autocomplete="name" class="input" id="index-form-2-field-1" name="name" required=""/></div>
+<div class="field"><label for="index-form-2-field-2">Телефон</label><input autocomplete="tel" class="input" id="index-form-2-field-2" name="phone" required="" type="tel"/></div>
+<div class="field field--wide"><label for="index-form-2-field-3">Комментарий</label><textarea id="index-form-2-field-3" name="comment" placeholder="Площадь, тип кровли, задача" rows="4"></textarea></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </aside>
 </div>
@@ -323,16 +326,16 @@
 <span class="eyebrow">Заявка</span>
 <h2>Получить расчёт</h2>
 <p class="text-muted">Прикрепите проект или фото кровли. Инженер уточнит детали и подготовит предварительную смету.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="index"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" required=""/></div>
-<div class="field"><label>Услуга</label><select><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
-<div class="field"><label>Площадь</label><input class="input" placeholder="Например, 240 м²"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="index-form-3-field-1">Имя</label><input autocomplete="name" class="input" id="index-form-3-field-1" name="name" placeholder="Ваше имя" required=""/></div>
+<div class="field"><label for="index-form-3-field-2">Телефон</label><input autocomplete="tel" class="input" id="index-form-3-field-2" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="index-form-3-field-3">Услуга</label><select id="index-form-3-field-3" name="service"><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
+<div class="field"><label for="index-form-3-field-4">Площадь</label><input class="input" id="index-form-3-field-4" name="area" placeholder="Например, 240 м²"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </div>
 </div>

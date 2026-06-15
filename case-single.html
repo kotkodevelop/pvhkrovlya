@@ -108,7 +108,7 @@
 </details>
 <details class="burger-menu-group" open="">
 <summary>Отзывы<span></span></summary>
-<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#text">Видеоотзывы</a></div>
+<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#video">Видеоотзывы</a></div>
 </details>
 <details class="burger-menu-group" open="">
 <summary>Полезная информация<span></span></summary>
@@ -140,7 +140,7 @@
 <a class="btn btn--outline" href="cases.html">Смотреть работы</a>
 </div>
 </div>
-</section> <section class="section section--white"><div class="container article-layout"><article class="article-body reveal"><div class="case-meta case-meta--big"><span><b>Тип:</b> жилой объект</span><span><b>Площадь:</b> 2 338 м²</span><span><b>Регион:</b> Московская область</span><span><b>Система:</b> ПВХ-мембрана с утеплением</span></div><h2>Задача</h2><p>Устроить надежную плоскую кровлю с качественными примыканиями, утеплением и контролем водоотведения.</p><h2>Решение</h2><p>Подготовили основание, подобрали кровельную систему, выполнили монтаж мембраны, сварку швов и контроль узлов.</p><h2>Результат</h2><p>Объект сдан с фотофиксацией этапов, актами и гарантийными обязательствами по договору.</p><div class="gallery-grid"><img alt="Галерея" src="assets/img/case-villa.png"/><img alt="Галерея" src="assets/img/roof-membrane.png"/><img alt="Галерея" src="assets/img/hero-flat-roof.png"/><img alt="Галерея" src="assets/img/green-roof.png"/></div></article><aside class="info-panel reveal"><h3>Поля кейса в acf</h3><p>object_type, area, region, task, solution, materials, gallery, result, related_services.</p><button class="btn btn--gold btn--full" data-modal-open="">Хочу похожий расчет</button></aside></div></section> <section class="section section--dark section-compact">
+</section> <section class="section section--white"><div class="container article-layout"><article class="article-body reveal"><div class="case-meta case-meta--big"><span><b>Тип:</b> жилой объект</span><span><b>Площадь:</b> 2 338 м²</span><span><b>Регион:</b> Московская область</span><span><b>Система:</b> ПВХ-мембрана с утеплением</span></div><h2>Задача</h2><p>Устроить надежную плоскую кровлю с качественными примыканиями, утеплением и контролем водоотведения.</p><h2>Решение</h2><p>Подготовили основание, подобрали кровельную систему, выполнили монтаж мембраны, сварку швов и контроль узлов.</p><h2>Результат</h2><p>Объект сдан с фотофиксацией этапов, актами и гарантийными обязательствами по договору.</p><div class="gallery-grid"><img alt="Галерея" src="assets/img/case-villa.png" width="512" height="512" decoding="async" loading="lazy"/><img alt="Галерея" src="assets/img/roof-membrane.png" width="512" height="512" decoding="async" loading="lazy"/><img alt="Галерея" src="assets/img/hero-flat-roof.png" width="512" height="512" decoding="async" loading="lazy"/><img alt="Галерея" src="assets/img/green-roof.png" width="512" height="512" decoding="async" loading="lazy"/></div></article><aside class="info-panel reveal"><h3>Поля кейса в acf</h3><p>object_type, area, region, task, solution, materials, gallery, result, related_services.</p><button class="btn btn--gold btn--full" data-modal-open="">Хочу похожий расчет</button></aside></div></section> <section class="section section--dark section-compact">
 <div class="container cta-strip reveal">
 <div>
 <span class="eyebrow">Расчёт</span>
@@ -181,16 +181,16 @@
 <span class="eyebrow">Заявка</span>
 <h2>Получить расчёт</h2>
 <p class="text-muted">Прикрепите проект или фото кровли. Инженер уточнит детали и подготовит предварительную смету.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="case-single"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" required=""/></div>
-<div class="field"><label>Услуга</label><select><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
-<div class="field"><label>Площадь</label><input class="input" placeholder="Например, 240 м²"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="case-single-form-1-field-1">Имя</label><input autocomplete="name" class="input" id="case-single-form-1-field-1" name="name" placeholder="Ваше имя" required=""/></div>
+<div class="field"><label for="case-single-form-1-field-2">Телефон</label><input autocomplete="tel" class="input" id="case-single-form-1-field-2" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="case-single-form-1-field-3">Услуга</label><select id="case-single-form-1-field-3" name="service"><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
+<div class="field"><label for="case-single-form-1-field-4">Площадь</label><input class="input" id="case-single-form-1-field-4" name="area" placeholder="Например, 240 м²"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </div>
 </div>

@@ -108,7 +108,7 @@
 </details>
 <details class="burger-menu-group" open="">
 <summary>Отзывы<span></span></summary>
-<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#text">Видеоотзывы</a></div>
+<div class="burger-menu-group__body"><a href="reviews.html">Отзывы</a><a href="reviews.html#text">Текстовые отзывы</a><a href="reviews.html#video">Видеоотзывы</a></div>
 </details>
 <details class="burger-menu-group" open="">
 <summary>Полезная информация<span></span></summary>
@@ -142,22 +142,22 @@
 </div>
 </section>
 <section class="section section--white"><div class="container"><div class="section-head reveal"><div><span class="eyebrow">Сравнение</span><h2>До / после</h2></div></div><div class="before-grid">
-<article class="before-card reveal"><div class="before-card__images"><figure><img alt="Кровля до ремонта" src="assets/img/roof-membrane.png"/><figcaption>До</figcaption></figure><figure><img alt="Кровля после ремонта" src="assets/img/green-roof.png"/><figcaption>После</figcaption></figure></div><h3>Плоская кровля с протечками</h3><p>Демонтировали поврежденные слои, восстановили основание, сделали новую мембранную систему.</p><a class="link-line" href="case-single.html">Смотреть кейс</a></article>
-<article class="before-card reveal"><div class="before-card__images"><figure><img alt="Материалы до монтажа" src="assets/img/material-roll.png"/><figcaption>До</figcaption></figure><figure><img alt="Готовая кровля" src="assets/img/case-villa.png"/><figcaption>После</figcaption></figure></div><h3>Кровля загородного дома</h3><p>Собрали пирог под эксплуатацию, утепление и защиту примыканий.</p><a class="link-line" href="case-single.html">Смотреть кейс</a></article>
+<article class="before-card reveal"><div class="before-card__images"><figure><img alt="Кровля до ремонта" src="assets/img/roof-membrane.png" width="512" height="512" decoding="async" loading="lazy"/><figcaption>До</figcaption></figure><figure><img alt="Кровля после ремонта" src="assets/img/green-roof.png" width="512" height="512" decoding="async" loading="lazy"/><figcaption>После</figcaption></figure></div><h3>Плоская кровля с протечками</h3><p>Демонтировали поврежденные слои, восстановили основание, сделали новую мембранную систему.</p><a class="link-line" href="case-single.html">Смотреть кейс</a></article>
+<article class="before-card reveal"><div class="before-card__images"><figure><img alt="Материалы до монтажа" src="assets/img/material-roll.png" width="512" height="512" decoding="async" loading="lazy"/><figcaption>До</figcaption></figure><figure><img alt="Готовая кровля" src="assets/img/case-villa.png" width="512" height="512" decoding="async" loading="lazy"/><figcaption>После</figcaption></figure></div><h3>Кровля загородного дома</h3><p>Собрали пирог под эксплуатацию, утепление и защиту примыканий.</p><a class="link-line" href="case-single.html">Смотреть кейс</a></article>
 </div></div></section>
 <section class="section"><div class="container split"><div class="reveal"><span class="eyebrow">Качество</span><h2>Что важно смотреть на фото</h2><ul class="check-list"><li>Ровность и чистота швов</li><li>Примыкания к парапетам и трубам</li><li>Уклоны и водоотвод</li><li>Аккуратность проходок и воронок</li><li>Отсутствие мусора после сдачи</li></ul></div><aside class="contact-card contact-card--premium reveal">
 <span class="eyebrow">Заявка</span>
 <h3>Разобрать ваш объект</h3>
 <p class="text-muted">Опишите объект, приложите проект или фото. Ответим и подготовим предварительный расчёт.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="before-after"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" required=""/></div>
-<div class="field field--wide"><label>Комментарий</label><textarea placeholder="Площадь, тип кровли, задача" rows="4"></textarea></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="before-after-form-1-field-1">Имя</label><input autocomplete="name" class="input" id="before-after-form-1-field-1" name="name" required=""/></div>
+<div class="field"><label for="before-after-form-1-field-2">Телефон</label><input autocomplete="tel" class="input" id="before-after-form-1-field-2" name="phone" required="" type="tel"/></div>
+<div class="field field--wide"><label for="before-after-form-1-field-3">Комментарий</label><textarea id="before-after-form-1-field-3" name="comment" placeholder="Площадь, тип кровли, задача" rows="4"></textarea></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </aside></div></section>
 </main>
@@ -191,16 +191,16 @@
 <span class="eyebrow">Заявка</span>
 <h2>Получить расчёт</h2>
 <p class="text-muted">Прикрепите проект или фото кровли. Инженер уточнит детали и подготовит предварительную смету.</p>
-<form class="js-form">
+<form class="js-form" data-form-context="before-after"><div aria-hidden="true" class="hp-field"><label>Не заполняйте это поле<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <div class="form-grid">
-<div class="field"><label>Имя</label><input class="input" placeholder="Ваше имя" required=""/></div>
-<div class="field"><label>Телефон</label><input class="input" placeholder="+7 ___ ___-__-__" required=""/></div>
-<div class="field"><label>Услуга</label><select><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
-<div class="field"><label>Площадь</label><input class="input" placeholder="Например, 240 м²"/></div>
-<label class="upload field--wide"><input type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
+<div class="field"><label for="before-after-form-2-field-1">Имя</label><input autocomplete="name" class="input" id="before-after-form-2-field-1" name="name" placeholder="Ваше имя" required=""/></div>
+<div class="field"><label for="before-after-form-2-field-2">Телефон</label><input autocomplete="tel" class="input" id="before-after-form-2-field-2" name="phone" placeholder="+7 ___ ___-__-__" required="" type="tel"/></div>
+<div class="field"><label for="before-after-form-2-field-3">Услуга</label><select id="before-after-form-2-field-3" name="service"><option>Монтаж кровли</option><option>Ремонт кровли</option><option>Обследование</option><option>Проектирование</option></select></div>
+<div class="field"><label for="before-after-form-2-field-4">Площадь</label><input class="input" id="before-after-form-2-field-4" name="area" placeholder="Например, 240 м²"/></div>
+<label class="upload field--wide"><input accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.webp" name="project_file" type="file"/><span class="upload__icon">↑</span><span data-file-label="">Прикрепить проект или фото</span></label>
 </div>
-<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button>
-<p class="note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой конфиденциальности</a>.</p>
+<button class="btn btn--gold btn--full" type="submit">Отправить заявку</button><p class="form-status" data-form-status="" role="status"></p>
+<label class="consent-check"><input name="privacy_consent" required="" type="checkbox" value="1"/><span>Согласен на обработку данных по <a href="privacy.html">политике конфиденциальности</a>.</span></label>
 </form>
 </div>
 </div>
